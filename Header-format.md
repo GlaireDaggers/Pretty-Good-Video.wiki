@@ -7,9 +7,9 @@ struct PGV_Header {
 	u32 video_frames;		// number of frames in video chunk
 	u32 video_width;		// width of each video frame
 	u32 video_height;		// height of each video frame
-	u32 video_framerate;	// framerate of video
+	u32 video_framerate;		// framerate of video
 	u32 audio_samples;		// number of samples per channel in audio chunk
-	u32 audio_samplerate;	// samplerate of audio data
+	u32 audio_samplerate;		// samplerate of audio data
 	u32 audio_channels;		// number of channels in audio chunk
 	u32 audio_sync;			// sync hint - if >0, number of exact audio samples per video frame
 	u32 video_offset;		// offset from start of file to video chunk
